@@ -1,0 +1,128 @@
+{
+  "item_id": 0,
+  "title": "accuracy_garmin_nuvi_255W_gps",
+  "short_summary": "Garmin software provides accurate directions, whereever we intend to go . This function is not accurate if you don't leave it in battery mode . GPS Navigator doesn't navigate accurately on a straight road .",
+  "pros": [
+    ", Very Accurate but with one small glitch I found , I'll explain in the CONS This is a great GPS, it …",
+    "In closing, this is a fantastic GPS with some very nice features and is very accurate in directions .",
+    "I've even used it in the pedestrian mode, and it's amazing how accurate it is .",
+    "Easy to use, excellent accuracy, nice and intuitive interface .",
+    "Very easy to operate and pretty accurate as well, only led me astray once and that was in northern Maine where roads …"
+  ],
+  "cons": [
+    "I was a little disappointed in the inaccuracy of the posted speed limit, as I'm guilty of not paying close enough attention …",
+    "I had a GPS 10, years ago when I owned a boat that was difficult to use and with very poor accuracy …",
+    "This function is not accurate if you don't leave it in battery mode say, when you stop at the Cracker Barrell for …",
+    "The estimated time to arrival does not seem to calculate the travelling time accurately .",
+    "Less traveled rural roads will not be accurate on any unit ."
+  ],
+  "summary_sentiment": {
+    "label": "negative",
+    "score": 0.9750932417809963
+  },
+  "topics": [
+    {
+      "topic_id": 0,
+      "terms": [
+        "accurate",
+        "easy",
+        "use",
+        "ve",
+        "quite",
+        "roads"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "terms": [
+        "accuracy",
+        "point",
+        "good",
+        "yards",
+        "100",
+        "turn"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "terms": [
+        "gps",
+        "directions",
+        "accurate",
+        "nice",
+        "highly",
+        "quickly"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "terms": [
+        "interstate",
+        "signs",
+        "speed",
+        "limit",
+        "stated",
+        "machines"
+      ]
+    },
+    {
+      "topic_id": 4,
+      "terms": [
+        "time",
+        "map",
+        "arrival",
+        "pretty",
+        "route",
+        "accurate"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "topic_id": 0,
+      "quote": "This function is not accurate if you don't leave it in battery mode say, when you stop at the Cracker Barrell for lunch and to play one of those trangle games with the tees ."
+    },
+    {
+      "topic_id": 0,
+      "quote": "After 2 weeks, it has yet to make a mistake, and is always completely accurate , even to the point of telling me which side of the street my destination is on ."
+    },
+    {
+      "topic_id": 2,
+      "quote": "0 out of 5 stars Inexpensive, accurate, plenty of features, August 6, 2009 The only glitch I have found so far is that the speed limits are not 100% accurate, although the GPS, amazingly, is able to very accurately tell "
+    },
+    {
+      "topic_id": 2,
+      "quote": "I had a GPS 10, years ago when I owned a boat that was difficult to use and with very poor accuracy so I had assumed that the road GPS wasn't any better ."
+    },
+    {
+      "topic_id": 4,
+      "quote": "I'm really glad I bought it though, and like the easy to read graphics, the voice used to tell you the name of the street you are to turn on, the uncannily accurate estimates of mileage and time of arrival …"
+    },
+    {
+      "topic_id": 4,
+      "quote": "I can't believe how accurate and detailed the information estimated time of arrival,speed limits along the way,and detailed map of my route, to name a few ."
+    },
+    {
+      "topic_id": 1,
+      "quote": "Accuracy is as good as any other unit, they all sometimes tell you you have arrived when you haven't, or continue to tell you to turn when you're already there ."
+    },
+    {
+      "topic_id": 1,
+      "quote": "What the 255w does best is find a street address, business, point of interest, hospital or airport and give you turn, by, turn directions with amazing accuracy ."
+    },
+    {
+      "topic_id": 3,
+      "quote": "I used it the day I bought it, and then this morning, and as soon as it comes on it is ready to navigate The only downfall of this product, and the only reason I did not give it 5 …"
+    },
+    {
+      "topic_id": 3,
+      "quote": "I was a little disappointed in the inaccuracy of the posted speed limit, as I'm guilty of not paying close enough attention to those signs, especially w interstate speed traps that are constantly changing up and down ."
+    }
+  ],
+  "meta": {
+    "n_input_sentences": 65,
+    "method": "hf",
+    "sentiment_enabled": true,
+    "sentiment_checkpoint": "/Users/andrey/Downloads/bert-mini-amazon-polarity/checkpoint-2346"
+  }
+}
